@@ -4,30 +4,30 @@
 class PlatformCli < Formula
   desc "Command-line client for the platform"
   homepage "https://beta.backend.com"
-  version "0.589.0"
+  version "0.590.0"
 
   on_macos do
     # The bundled Erlang runtime is built for macOS 14 and later
     depends_on macos: :sonoma
 
     on_arm do
-      url "https://packages.backend.com/cli/0.589.0/platform-cli-macos-arm64"
-      sha256 "9931b8cefd1041a3c05898fd2a2b14c352dc60531281adaec915c1e29a7aa321"
+      url "https://packages.backend.com/cli/0.590.0/platform-cli-macos-arm64"
+      sha256 "9f51cb19c2d5df0dd103362a8c7dd254ad8fb11adf0d716a7b69d95762e8e0eb"
     end
     on_intel do
-      url "https://packages.backend.com/cli/0.589.0/platform-cli-macos-amd64"
-      sha256 "78ed944451094425a8dff445a7071bbc8168f1a9ad1727383b0887a775a7cfe8"
+      url "https://packages.backend.com/cli/0.590.0/platform-cli-macos-amd64"
+      sha256 "abe709221fac6416e42f9edfa8d2c36567ec1eb2f2778646fa4247623614c0a4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://packages.backend.com/cli/0.589.0/platform-cli-linux-arm64"
-      sha256 "4749fc332f4ea8be17b52db87b1f403f1a84927533108bd58689fad704f5ab48"
+      url "https://packages.backend.com/cli/0.590.0/platform-cli-linux-arm64"
+      sha256 "fbe2bf9fd121b6d2e0ce336c80235ec4559a322f26f40af2cce87110ffb51fd5"
     end
     on_intel do
-      url "https://packages.backend.com/cli/0.589.0/platform-cli-linux-amd64"
-      sha256 "b77c3cc50c691b17069b20c64997cd76b44988f3e68a06f28612f0b10ac4587a"
+      url "https://packages.backend.com/cli/0.590.0/platform-cli-linux-amd64"
+      sha256 "ba5db7a597db25c7e19ee6592aafacc5d7e75c5c87818a0f18d4fa6204f54d0b"
     end
   end
 
